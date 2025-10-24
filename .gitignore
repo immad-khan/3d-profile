@@ -1,0 +1,21 @@
+# Ignore backup files and common OS artifacts
+*.bak
+*.tmp
+*.temp
+*.swp
+*.swo
+*.docx
+Thumbs.db
+.DS_Store
+
+# Node / dependency folders (if ever added)
+node_modules/
+
+# Environment files
+.env
+
+# Visual Studio / IDE
+.vscode/
+
+# Log files
+*.log
